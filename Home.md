@@ -1,8 +1,8 @@
-**Note: The primary documentation covering this example application is located in [Nokia Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!code-examples/music-explorer.html).**
+**Note: The primary documentation covering this example application is located in [Lumia Developer's Library](http://developer.nokia.com/Resources/Library/Lumia/#!code-examples/music-explorer.html).**
 
 ---
 
-Music Explorer is a Nokia example application demonstrating the use of Nokia Music API together with standard Windows Phone 8 audio features to create an immersive music experience. It shows how to take advantage of [Nokia Music API](http://www.developer.nokia.com/Resources/Library/Lumia/#!nokia-music-apis.html) features such as searching for artists by name, requesting top artists and new releases, and it also shows how to launch Nokia Music application from within another application to play mix radio or show artist and product information.
+Music Explorer is an example application demonstrating the use of Nokia Music API together with standard Windows Phone 8 audio features to create an immersive music experience. It shows how to take advantage of [Nokia Music API](http://www.developer.nokia.com/Resources/Library/Lumia/#!nokia-music-apis.html) features such as searching for artists by name, requesting top artists and new releases, and it also shows how to launch Nokia Music application from within another application to play mix radio or show artist and product information.
 
 Besides utilizing Nokia Music API features, the app integrates with the local music in the device in a number of educated ways. Favourites are ordered according to the most played artist in the device, recommended list is ordered by how many times an artist is found to be similar to your favourites, and you can also play the local songs of your favourite artist.
 

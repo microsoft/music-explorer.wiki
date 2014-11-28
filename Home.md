@@ -10,7 +10,7 @@ Besides utilizing Nokia Music API features, the app integrates with the local mu
 
 ### Compatibility
 
-Music Explorer is compatible with Nokia Lumia Windows Phone 8 devices.
+Music Explorer is compatible with Lumia Windows Phone 8 devices.
 
 ### Using the prebuilt installation package
 
@@ -19,7 +19,7 @@ tool that comes with the Windows Phone 8 SDK.
 
 ### Building the application
 
-Download the application solution source code and open the `MusicExplorer.sln` file in the Microsoft Visual Studio Express for Windows Phone 8. Follow the instructions in [README.md](https://github.com/nokia-developer/music-explorer/blob/master/README.md) to install required libraries with NuGet Package Manager. Start building and running the application by hitting F5 or selecting Start Debugging from the Debug menu.
+Download the application solution source code and open the `MusicExplorer.sln` file in the Microsoft Visual Studio Express for Windows Phone 8. Follow the instructions in [README.md](https://github.com/Microsoft/music-explorer/blob/master/README.md) to install required libraries with NuGet Package Manager. Start building and running the application by hitting F5 or selecting Start Debugging from the Debug menu.
 
 ## Design
 
@@ -27,23 +27,23 @@ The application is visually attractive example demonstrating how to take advanta
 
 The main panorama of the application contains six items: favourites, recommended, what's new, who's hot, genres, and mixes. Favourites shows 20 most played artists in the device and the artist information is retrieved using Nokia Music API. Recommended shows artists which are found to be similar to your favourites and the list is ordered by how many times an artist is found to be similar to your favourites. What's new and who's hot simply show 10 latest products and 10 top artists in Nokia Music service. Genres and mixes show corresponding lists of available genres and mixes in Nokia Music service. All the lists are country specific, and for this reason locationing services are used to obtain device's current location. The main panorama of the application is shown in full in the picture below.
 
-![Full panorama](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_panorama_full_small.png)
+![Full panorama](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_panorama_full_small.png)
 
 Nokia Music API can also be used to launch Nokia Music app from the context of a different application. Nokia Music app can be launched for example to artist or product view or it can be launched directly to play a selected radio mix. A note symbol is shown whenever interaction with specific item takes the user into Nokia Music (see for example the list of "what's new" above).
 
 Another main component of the user interface is the artist pivot. Artist pivot can be used to find out what kind of products are available in Nokia Music service for a certain artist. It is impossible to buy products using Nokia Music API and interaction with a product takes user to Nokia Music application where the product can be bought. While in artist pivot, it is also possible to launch artist mix in Nokia Music or to listen to local tracks stored in the device. Below are screenshots of the artist pivot.
 
-![Pivot 1](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_pivot1_small.png)&nbsp;
-![Pivot 2](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_pivot2_small.png)&nbsp;
-![Pivot 3](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_pivot3_small.png)&nbsp;
-![Pivot 4](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_pivot4_small.png)&nbsp;
-![Pivot 5](https://github.com/nokia-developer/music-explorer/raw/master/doc/screenshots/me_pivot5_small.png)
+![Pivot 1](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_pivot1_small.png)&nbsp;
+![Pivot 2](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_pivot2_small.png)&nbsp;
+![Pivot 3](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_pivot3_small.png)&nbsp;
+![Pivot 4](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_pivot4_small.png)&nbsp;
+![Pivot 5](https://github.com/Microsoft/music-explorer/raw/master/doc/screenshots/me_pivot5_small.png)
 
 ## Implementation
 
 ### Architecture
 
-![Architecture](https://github.com/nokia-developer/music-explorer/raw/master/doc/architecture.png)
+![Architecture](https://github.com/Microsoft/music-explorer/raw/master/doc/architecture.png)
 
 #### User interface
 
@@ -69,7 +69,7 @@ Media APIs in namespace `Microsoft.Xna.Framework.Media`, especially classes `Med
 
 #### Prerequisites
 
-In order to use Nokia Music API, application must have an unique app ID and app token (unless using launchers only). These can be obtained by visiting [API registration page](http://nokia.ly/apisignup) and requesting credentials for Nokia Music API. WP8 application must also add reference to the actual Nokia Music API client, which in turn requires a reference to JSON.Net library to be added to the application. Instructions to add the references to the solution can be found from [README.md](https://github.com/nokia-developer/music-explorer/blob/master/README.md) in the project source.
+In order to use Nokia Music API, application must have an unique app ID and app token (unless using launchers only). These can be obtained by visiting [API registration page](http://nokia.ly/apisignup) and requesting credentials for Nokia Music API. WP8 application must also add reference to the actual Nokia Music API client, which in turn requires a reference to JSON.Net library to be added to the application. Instructions to add the references to the solution can be found from [README.md](https://github.com/Microsoft/music-explorer/blob/master/README.md) in the project source.
 
 #### Localizing the API
 
